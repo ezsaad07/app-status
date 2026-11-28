@@ -1,1 +1,11 @@
-
+{
+  "ts": 1795851226797,
+  "entries": [
+    {
+      "licenseId": "L26-2E520F",
+      "revoked": true,
+      "revokedAt": "2026-11-26T06:03:34.699Z"
+    }
+  ],
+  "sig": "r7rbva2RgbB15asTjTCS5ILIjqHqDoBi6+nJr+DBZntJZj6wCWRQmE+MUFdZZTgn87UWEehWRM/reSfbWB0LAw=="
+}
