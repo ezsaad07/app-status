@@ -1,6 +1,11 @@
 {
-  "ts": 1795851689390,
+  "ts": 1795882613496,
   "entries": [
+    {
+      "licenseId": "L26-AF265C",
+      "revoked": true,
+      "revokedAt": "2026-11-28T16:16:41.216Z"
+    },
     {
       "licenseId": "L26-929559",
       "revoked": true,
@@ -16,5 +21,5 @@
       "revokedAt": "2026-11-26T06:03:34.699Z"
     }
   ],
-  "sig": "CVNhlorEEyS28fmXOQNt/JF0WE/mpLEUW4srAcoafGNKHpkQNC5h4YWvFgkwamW4n1D+ByMH3LHj9s2jcidpDw=="
+  "sig": "5YdaAsJdTerzo2QcKQu6QJ4VETTRu75ds1xVyZxWoDPrCoC+Nj2TudHN8+eKMDXIz/KIput/+w4hFVYz9rVcAA=="
 }
