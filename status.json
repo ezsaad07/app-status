@@ -1,5 +1,11 @@
 {
-  "ts": 1796210800781,
-  "entries": [],
-  "sig": "fL9JfagVUL/bljqkBxmHQz68SLAUsuS3TtoeZ99fzIKOx/1u8ovMFvpnhmgjCQ0sdZ3NuVeeffJ6mLG5/tUTAA=="
+  "ts": 1796458331416,
+  "entries": [
+    {
+      "licenseId": "L26-57A599",
+      "revoked": true,
+      "revokedAt": "2026-12-05T08:12:11.227Z"
+    }
+  ],
+  "sig": "y9ZMzC/ICfqy6QBLGHYEwXJlop0ZgvpDQsApp24+eBTa7LUj5g6SFQ+HyHB0p/DQngpbheBlTHzWPyfwKJhlCQ=="
 }
