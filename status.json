@@ -1,6 +1,10 @@
 {
-  "ts": 1797057967539,
+  "ts": 1797794923646,
   "entries": [
+    {
+      "licenseId": "L26-FCAF69",
+      "renewedSupportUntil": "2028-12-20T14:21:33.338Z"
+    },
     {
       "licenseId": "L26-4FD347",
       "renewedSupportUntil": "2028-12-03T10:17:11.178Z"
@@ -15,5 +19,5 @@
       "revokedAt": "2026-12-05T08:12:11.227Z"
     }
   ],
-  "sig": "MNcemN/uDVTGllx2rT7pGVuVNMS+2OYeuv2nwUJutxf5qsWkRPKnPM4Wynls/o9kdXXPtQlO174Fjj8ms4PdAg=="
+  "sig": "oUkD+n/3VxnoWIw4kSz8gbG0Yb6rB+G2f8TDEQLZM4apwjevy5l3KRYqatDMJyVSFDn7UCA8A8QkKoJoBOaVDA=="
 }
